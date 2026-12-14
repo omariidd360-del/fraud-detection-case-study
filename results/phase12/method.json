@@ -1,0 +1,12 @@
+{
+  "fit_year": 2023,
+  "validation_year": 2024,
+  "fit_rows": 50000,
+  "validation_rows": 348206,
+  "seed": 42,
+  "excludes_risk_score": true,
+  "encoding": "numerical z-scaled and categorical unscaled one-hot",
+  "pca_dimensions": 20,
+  "cluster_dimensions": 10,
+  "k": 6
+}
